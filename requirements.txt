@@ -1,0 +1,39 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "cbc9ed05-7dc4-45ca-972c-e754f215c98b",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "pandas\n",
+    "numpy\n",
+    "matplotlib\n",
+    "seaborn\n",
+    "jupyter\n"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:jupenv]",
+   "language": "python",
+   "name": "conda-env-jupenv-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
